@@ -11,13 +11,13 @@ jobs:
       - name: Install build tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y debhelper dpkg-dev apt-utils
+          sudo apt-get install -y debhelper dpkg-dev apt-utils fakeroot
       - name: Build and publish icon theme packages
         run: |
           set -e
           for repo in basalt-icon-theme basalt-kde-theme basalt-default-settings; do
             git clone --depth 1 "https://github.com/Basalt-Linux/${repo}.git" "src-${repo}"
-            (cd "src-${repo}" && dh binary)
+            (cd "src-${repo}" && fakeroot debian/rules binary)
             mkdir -p "pool/main/b/${repo}"
             cp ${repo}_*.deb "pool/main/b/${repo}/"
             rm -rf "src-${repo}" ${repo}_*.buildinfo ${repo}_*.changes
