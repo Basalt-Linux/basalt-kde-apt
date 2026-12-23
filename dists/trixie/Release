@@ -1,14 +1,20 @@
-Origin: Basalt Linux
-Label: Basalt Linux KDE
-Suite: stable
-Codename: trixie
-Date: Wed, 23 Dec 2026 10:26:49 UTC
 Architectures: amd64
+Codename: trixie
 Components: main
+Date: Wed, 23 Dec 2026 11:50:33 +0000
 Description: Basalt Linux KDE edition package archive
+Label: Basalt Linux KDE
+Origin: Basalt Linux
+Suite: stable
 MD5Sum:
- cb50c7c65fce6f8ca8b836c4f8df7e0e 4672 main/binary-amd64/Packages
- 5d7a5849d1b7b4d733b3376298a49bf2 1760 main/binary-amd64/Packages.gz
+ 8bc0d2b4ce08b53bd236b5de05523bfb             8275 main/binary-amd64/Packages
+ c33119b1d6dfe502ec105ad99071f447             2411 main/binary-amd64/Packages.gz
+SHA1:
+ a8d02527fbbdf3f98958a582a7da692727193b5d             8275 main/binary-amd64/Packages
+ 460b8fa1424f4ec0e99742deb8a8dcac55506c7a             2411 main/binary-amd64/Packages.gz
 SHA256:
- e6a5de289886cc7f87ca79a6db5f1c87020edc1f1c3b1fab7790e1166d31ad87 4672 main/binary-amd64/Packages
- a54332621ab0827d4fc4d5dd07eeb750915253447978fd940ec5bb3b0ef9f8bf 1760 main/binary-amd64/Packages.gz
+ 71c438960b3929c433eadd768c4cc74597b5d44640e7f9a2d5a0ba9a30086280             8275 main/binary-amd64/Packages
+ e37fc73fcde9290a00db1f77a8f8b888a6248948686ebf68ce254150d1ba27b2             2411 main/binary-amd64/Packages.gz
+SHA512:
+ 0ff13afeb71a59ccba80519de460db2dfb0bb5dfe27cd71063c4fec222c67d1b7780985ae52694463d8137f097990451726aca696b19d7b3a8169781d3c99312             8275 main/binary-amd64/Packages
+ 9e6c7a5a66276efc1f459179eb8ef6146a784702c6089179fbf16dd2e0c3ce8ace59f92193f9b096575a399d384409888009c5beaf1f8a2ca150c422a25c49c3             2411 main/binary-amd64/Packages.gz
