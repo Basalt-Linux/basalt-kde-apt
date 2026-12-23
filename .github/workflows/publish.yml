@@ -6,15 +6,17 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    container: debian:trixie
     steps:
-      - uses: actions/checkout@v4
       - name: Install build tools
         run: |
-          sudo apt-get update
-          sudo apt-get install -y debhelper dpkg-dev apt-utils fakeroot
+          apt-get update
+          apt-get install -y git ca-certificates debhelper dpkg-dev apt-utils fakeroot
       - name: Build and publish icon theme packages
         run: |
           set -e
+          git clone "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" apt
+          cd apt
           for repo in basalt-icon-theme basalt-kde-theme basalt-default-settings; do
             git clone --depth 1 "https://github.com/Basalt-Linux/${repo}.git" "src-${repo}"
             (cd "src-${repo}" && fakeroot debian/rules binary)
