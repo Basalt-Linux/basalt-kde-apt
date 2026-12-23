@@ -1,20 +1,20 @@
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Wed, 23 Dec 2026 11:50:33 +0000
+Date: Wed, 23 Dec 2026 14:26:45 +0000
 Description: Basalt Linux KDE edition package archive
 Label: Basalt Linux KDE
 Origin: Basalt Linux
 Suite: stable
 MD5Sum:
- 8bc0d2b4ce08b53bd236b5de05523bfb             8275 main/binary-amd64/Packages
- c33119b1d6dfe502ec105ad99071f447             2411 main/binary-amd64/Packages.gz
+ 20dd73db284570da4c15bf770498f017            12464 main/binary-amd64/Packages
+ c7a7e676e4a867fb87a63d23b4dc62e4             4018 main/binary-amd64/Packages.gz
 SHA1:
- a8d02527fbbdf3f98958a582a7da692727193b5d             8275 main/binary-amd64/Packages
- 460b8fa1424f4ec0e99742deb8a8dcac55506c7a             2411 main/binary-amd64/Packages.gz
+ a29ab6dcf30c77aad620297ba25aa6ebd5266ef9            12464 main/binary-amd64/Packages
+ 51b5b56680d8f3a5a4b530a5049d1ddffeddcbd9             4018 main/binary-amd64/Packages.gz
 SHA256:
- 71c438960b3929c433eadd768c4cc74597b5d44640e7f9a2d5a0ba9a30086280             8275 main/binary-amd64/Packages
- e37fc73fcde9290a00db1f77a8f8b888a6248948686ebf68ce254150d1ba27b2             2411 main/binary-amd64/Packages.gz
+ 9fd7b3fa177081aabe65b2d7a11d54ace01e91adda1ff31e1173e99627595ad9            12464 main/binary-amd64/Packages
+ cfdf0ca8ede813c12041846742fde38c1c3a90680f692b61425eb882fdc9bbce             4018 main/binary-amd64/Packages.gz
 SHA512:
- 0ff13afeb71a59ccba80519de460db2dfb0bb5dfe27cd71063c4fec222c67d1b7780985ae52694463d8137f097990451726aca696b19d7b3a8169781d3c99312             8275 main/binary-amd64/Packages
- 9e6c7a5a66276efc1f459179eb8ef6146a784702c6089179fbf16dd2e0c3ce8ace59f92193f9b096575a399d384409888009c5beaf1f8a2ca150c422a25c49c3             2411 main/binary-amd64/Packages.gz
+ ccb5cadcf30daa44b5755168b6b240a337d633c6bf3bd58b468b32041292377f5332759f9db4d25b54461da5fa2ae94a3b666a8fadb4ad6e0b4f94411089abf4            12464 main/binary-amd64/Packages
+ c00a84e5513567eda6a6ffc8f0d74a22a534bd8e3ce6dfbad97f566c33b35b3116286de5ed1a562f50eb5347eb880f1e72ecafbd07785348b70ec0a1c51fcd7e             4018 main/binary-amd64/Packages.gz
