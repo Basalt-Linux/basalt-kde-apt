@@ -1,0 +1,125 @@
+Package: basalt-artwork
+Version: 2.0
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 1335
+Section: kde
+Priority: optional
+Description: Default wallpaper backgrounds for Basalt Linux
+ Wallpapers for the Basalt Linux KDE edition: three light and
+ three dark backgrounds, installed to /usr/share/backgrounds with
+ links in /usr/share/wallpapers for KDE Plasma.
+Filename: pool/main/b/basalt-artwork/basalt-artwork_2.0_all.deb
+Size: 1279274
+MD5sum: 602bcbfe4074e1fad1acbdaab3c0d86c
+SHA1: 4e703857cc90ec5908ea8ba5319f6618fe948098
+SHA256: 46c9e5f3e886553b7f8ad8ebb5a313740870fa57b2bd2fe1b80bd242eb704e5a
+
+Package: basalt-branding
+Version: 2.0
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 441
+Depends: hicolor-icon-theme
+Section: kde
+Priority: optional
+Description: Basalt Linux logo and branding
+ Basalt Linux logo in all sizes, installed to the hicolor icon
+ theme so the panel app menu and About dialog show it.
+Filename: pool/main/b/basalt-branding/basalt-branding_2.0_all.deb
+Size: 312158
+MD5sum: ae93fce981af66e22ab8db4b416c80b5
+SHA1: f29bc3da7e7711116e85ca91cdd5fadca4d4f43b
+SHA256: 5318905c9cb1b27f42fb41a4cf1557c1811cea2dd86563d11426d0dae14f531e
+
+Package: basalt-default-settings
+Version: 2.0
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 2079
+Depends: sddm-theme-breeze, basalt-kde-theme, basalt-artwork, basalt-branding, sddm, papirus-icon-theme, breeze-cursor-theme
+Section: kde
+Priority: optional
+Description: Default settings for Basalt Linux KDE edition
+ Default KDE settings, panel layout, SDDM login theme,
+ About information for Basalt Linux.
+Filename: pool/main/b/basalt-default-settings/basalt-default-settings_2.0_all.deb
+Size: 801828
+MD5sum: 5b7f37f28fb53ae1f604838cc2131ce3
+SHA1: 3a4fad0983b10f8895fb0290f47cd65c2dc2d8c4
+SHA256: ef88e399bc116f2337d3a1957b0410b70e2da1c191600bb406838c1c836e96eb
+
+Package: basalt-grub-theme
+Version: 2.0
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 13
+Depends: grub-common
+Section: admin
+Priority: optional
+Homepage: https://github.com/Basalt-Linux/basalt-grub-theme
+Description: Basalt Linux plain GRUB menu settings
+ Plain GRUB menu colours with no theme and no background picture,
+ installed to /etc/default/grub.d.
+Filename: pool/main/b/basalt-grub-theme/basalt-grub-theme_2.0_all.deb
+Size: 1384
+MD5sum: aefa4c73486a3613fb51718e5ba8fba4
+SHA1: 00dd426820c57ce5c0903f85724aa47099c6fb54
+SHA256: 55129fa46a76ffbd1916cffbce22b3c642119cf148da7b120645d2eebbaa830b
+
+Package: basalt-kde-theme
+Version: 2.0
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 357
+Depends: papirus-icon-theme, breeze, breeze-cursor-theme
+Section: kde
+Priority: optional
+Description: Plasma look and feel theme for Basalt Linux
+ Light and dark global themes for the Basalt Linux KDE edition,
+ with matching colour schemes, splash screens and previews.
+ Icon theme Papirus and cursor theme breeze_cursors are selected
+ in the theme defaults.
+Filename: pool/main/b/basalt-kde-theme/basalt-kde-theme_2.0_all.deb
+Size: 291632
+MD5sum: 3f09e11f8a3cd167a0c5891abad0103c
+SHA1: 1b76447c887b7a8dd00193f38b8f80f207c2996b
+SHA256: a24014b4039d19aa7a95a3b78bd7f7443d9299e29c7d421486f5116d6f758ff2
+
+Package: basalt-plymouth-theme
+Version: 2.0
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 1277
+Depends: plymouth-themes
+Section: admin
+Priority: optional
+Description: Basalt Linux Plymouth boot theme
+ Light boot splash with the Basalt logo and a soft orange
+ glow, installed to /usr/share/plymouth/themes/basalt.
+Filename: pool/main/b/basalt-plymouth-theme/basalt-plymouth-theme_2.0_all.deb
+Size: 657684
+MD5sum: 7de0841ec524609733dead89ab15d6eb
+SHA1: b38a3540aebe5a43e2eeb0f530d70d4cc233119c
+SHA256: a481743d4876766ee4a78abf40aeef80de8aa75d667b1d59676e068eeb1c5951
+
+Package: calamares-settings-basalt
+Version: 2.0
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 521
+Depends: calamares, rsync, cryptsetup, libglib2.0-bin, keyutils, pkexec, qml-module-qtquick-window2, qml-module-qtquick2
+Conflicts: calamares-settings-debian
+Provides: calamares-settings
+Section: utils
+Priority: optional
+Homepage: https://github.com/Basalt-Linux/calamares-settings-basalt
+Description: Basalt Linux theme and settings for the Calamares Installer
+ Calamares is a generic installer framework for Linux distributions.
+ This package provides the Basalt Linux artwork and settings for the
+ Calamares installer, based on calamares-settings-debian.
+Filename: pool/main/c/calamares-settings-basalt/calamares-settings-basalt_2.0_all.deb
+Size: 450272
+MD5sum: 5bfd977c8d04880465f63f8885a9aa7e
+SHA1: 060a3551163e03279721bddcf8754ab8f8b34f32
+SHA256: e84b56f4cc39490d347f604221b8ed7e4023106f6977e2e0a8255165eb1484d8
