@@ -1,0 +1,41 @@
+name: Publish packages
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y debhelper dpkg-dev apt-utils
+      - name: Build and publish icon theme packages
+        run: |
+          set -e
+          for repo in basalt-icon-theme basalt-kde-theme basalt-default-settings; do
+            git clone --depth 1 "https://github.com/Basalt-Linux/${repo}.git" "src-${repo}"
+            (cd "src-${repo}" && dpkg-buildpackage -us -uc -b)
+            mkdir -p "pool/main/b/${repo}"
+            cp ${repo}_*.deb "pool/main/b/${repo}/"
+            rm -rf "src-${repo}" ${repo}_*.buildinfo ${repo}_*.changes
+          done
+          dpkg-scanpackages --multiversion pool > dists/trixie/main/binary-amd64/Packages
+          gzip -9 -kf dists/trixie/main/binary-amd64/Packages
+          apt-ftparchive \
+            -o APT::FTPArchive::Release::Origin="Basalt Linux" \
+            -o APT::FTPArchive::Release::Label="Basalt Linux KDE" \
+            -o APT::FTPArchive::Release::Suite="stable" \
+            -o APT::FTPArchive::Release::Codename="trixie" \
+            -o APT::FTPArchive::Release::Architectures="amd64" \
+            -o APT::FTPArchive::Release::Components="main" \
+            -o APT::FTPArchive::Release::Description="Basalt Linux KDE edition package archive" \
+            release dists/trixie > dists/trixie/Release.tmp
+          mv dists/trixie/Release.tmp dists/trixie/Release
+          git config user.name "Basalt Linux"
+          git config user.email "basalt@localhost"
+          git add pool dists
+          git commit -m "Publish Basalt icon theme packages"
+          git push
