@@ -102,6 +102,20 @@ SHA1: 967ae91c0d4ad879e71521aa4e573d7857078f44
 SHA256: acf550474d21b6749763fae4186ec5a71d3b4ca0410b6fd79d7a25eef37cb114
 SHA512: 147ea2fcca7322b9cff1e3feb253864cf2f65db086141a364b6b3bad54b29bd73fdbcabb51d0999b512f3c5369e4b7a97cd9af9a01feb49ffb9da3f3ed6d2325
 
+Package: basalt-default-settings
+Version: 2.3
+Maintainer: Basalt Linux
+Installed-Size: 4537
+Architecture: all
+Depends: sddm-theme-breeze, basalt-kde-theme, basalt-artwork, basalt-branding, sddm, basalt-icon-theme, breeze-cursor-theme
+Description: Default settings for Basalt Linux KDE edition Default KDE settings, panel layout, SDDM login theme, About information for Basalt Linux.
+Filename: pool/main/b/basalt-default-settings/basalt-default-settings_2.3_all.deb
+Size: 1981470
+MD5sum: 11909dccc8de26328eff1d9a9a2287c2
+SHA1: 387e884b30f9d4659f954c9ab5d268e960397e75
+SHA256: 6d4f630217626a7a9b03736934505f9ba8c707dd75c0d415766d0b6aa8c51b57
+SHA512: fef0f06192176225645664aa3501d6850829db43c008951f86e0f843a1a48c7bdf7f6cce872c7d84cf9214ba42a496b6c68902251c1061b66848c0ee22ebcd55
+
 Package: basalt-grub-theme
 Version: 2.0
 Architecture: all
@@ -140,6 +154,19 @@ MD5sum: 8e13d56bf8dfba8e9cb921ecee40a87b
 SHA1: 350d601a955658c3d3068a57e97e6ab3cf033f9d
 SHA256: 80c6e03dae4b7fa40eceaa0cc8e87d3e49832d3335487e75bcc2cfb6c92ff83b
 SHA512: 26c0b37373f07cd6dbf2135d6240f8c03bf3ecc1e18ac20ed56b5867d5fb30be309f902ef999fe1615322bc0c0c405d081f448f1bb68e7a4d7c0d4ea475aa387
+
+Package: basalt-icon-theme
+Version: 2.2
+Maintainer: Basalt Linux
+Installed-Size: 12376
+Architecture: all
+Description: Basalt icon theme The Basalt Linux icon theme. Based on the Tela icon theme by vinceliuice (GPL-3.0).
+Filename: pool/main/b/basalt-icon-theme/basalt-icon-theme_2.2_all.deb
+Size: 2109530
+MD5sum: 8138c6eddcdce65a228f0ae2368b84d7
+SHA1: 0231e6fe9412ef7860ef082ae79e30a3234fa726
+SHA256: 54500440226890ca73a248dd17f8b13c31d738d6a05d66cdb0a44a5aed398938
+SHA512: f89805922f2a22fde7bb40080fbf3fb14878de1befd086bb8a26fc588973fd147ce01c2a4ad29ed2428e6e729e8f52f20ae66a91bb8e93b814afccaae75b2ce6
 
 Package: basalt-kde-theme
 Version: 2.0
@@ -194,6 +221,20 @@ MD5sum: 03d396287353f5cd919ca2d124c93c85
 SHA1: 743f9894a5c154a8c696030b241e440dab2e3e92
 SHA256: dbd3aa701ad3d76f905168a818774a714508511eb07311ee1857635bb5cda9b8
 SHA512: 36c5f54f05e4646dc9b0413b6a2e3ca83f2cd555f6135c56a931d73de43b5cb00e4db348cac86dacff5c15c07fc896d0b44a438461f41cff39d72d854f20fcc4
+
+Package: basalt-kde-theme
+Version: 2.3
+Maintainer: Basalt Linux
+Installed-Size: 343
+Architecture: all
+Depends: basalt-icon-theme, breeze, breeze-cursor-theme
+Description: Plasma look and feel theme for Basalt Linux Light and dark global themes for the Basalt Linux KDE edition, with matching colour schemes, splash screens and previews. Icon theme Papirus and cursor theme breeze_cursors are selected in the theme defaults.
+Filename: pool/main/b/basalt-kde-theme/basalt-kde-theme_2.3_all.deb
+Size: 292214
+MD5sum: b1d36eb004b4957319eb579ccf636cf8
+SHA1: 5c7e353c518153999179883510034864f5c93066
+SHA256: acfba37530e90847eedd0ca513a4b877e33922b2a6eb87f3dfc2f5cafc9ad855
+SHA512: 8c724b465ae31ad7861c058776d4f32a7e781d3bd8874acc5174c418dc1f95a3d7699b554bb09ee7790fe534bda0ec823832f1fbb6dc72dff74e8a193912bc42
 
 Package: basalt-plymouth-theme
 Version: 2.0
