@@ -17,7 +17,7 @@ jobs:
           set -e
           for repo in basalt-icon-theme basalt-kde-theme basalt-default-settings; do
             git clone --depth 1 "https://github.com/Basalt-Linux/${repo}.git" "src-${repo}"
-            (cd "src-${repo}" && dpkg-buildpackage -us -uc -b)
+            (cd "src-${repo}" && dh binary)
             mkdir -p "pool/main/b/${repo}"
             cp ${repo}_*.deb "pool/main/b/${repo}/"
             rm -rf "src-${repo}" ${repo}_*.buildinfo ${repo}_*.changes
