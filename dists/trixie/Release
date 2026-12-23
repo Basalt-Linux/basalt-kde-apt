@@ -1,0 +1,14 @@
+Origin: Basalt Linux
+Label: Basalt Linux KDE
+Suite: stable
+Codename: trixie
+Date: Wed, 23 Dec 2026 10:26:49 UTC
+Architectures: amd64
+Components: main
+Description: Basalt Linux KDE edition package archive
+MD5Sum:
+ cb50c7c65fce6f8ca8b836c4f8df7e0e 4672 main/binary-amd64/Packages
+ 5d7a5849d1b7b4d733b3376298a49bf2 1760 main/binary-amd64/Packages.gz
+SHA256:
+ e6a5de289886cc7f87ca79a6db5f1c87020edc1f1c3b1fab7790e1166d31ad87 4672 main/binary-amd64/Packages
+ a54332621ab0827d4fc4d5dd07eeb750915253447978fd940ec5bb3b0ef9f8bf 1760 main/binary-amd64/Packages.gz
