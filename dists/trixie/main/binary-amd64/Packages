@@ -275,6 +275,25 @@ Description: Plasma look and feel theme for Basalt Linux
  Icon theme Basalt and cursor theme breeze_cursors are selected
  in the theme defaults.
 
+Package: basalt-kde-theme
+Version: 2.5
+Architecture: all
+Maintainer: Basalt Linux
+Installed-Size: 389
+Depends: basalt-icon-theme, breeze, breeze-cursor-theme
+Filename: pool/main/b/basalt-kde-theme/basalt-kde-theme_2.5_all.deb
+Size: 294284
+MD5sum: acdcaaf3275918698718ad0be7e10ccd
+SHA1: e5fa7170a372b8dd584fb6ceddfd33cd0b2bcc8c
+SHA256: 29f4a5ffaa7e3b528ce60f62960994eea57820dccc0aad46be59b7a6bdc1566e
+Section: kde
+Priority: optional
+Description: Plasma look and feel theme for Basalt Linux
+ Light and dark global themes for the Basalt Linux KDE edition,
+ with matching colour schemes, splash screens and previews.
+ Icon theme Basalt and cursor theme breeze_cursors are selected
+ in the theme defaults.
+
 Package: basalt-plymouth-theme
 Version: 2.0
 Architecture: all
